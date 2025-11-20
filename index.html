@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portfolio — Slicing</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small extras to match the reference feel */
+    .hero-gradient { background: linear-gradient(180deg, #ffffff 0%, #f3f7fb 100%); }
+  </style>
+</head>
+<body class="font-sans bg-gray-50 text-gray-800">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-white/75 backdrop-blur-sm border-b">
+    <nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#" class="text-2xl font-extrabold">Fadhlan</a>
+      <ul class="flex gap-6 text-sm">
+        <li><a href="#projects" class="hover:text-blue-600">Projects</a></li>
+        <li><a href="#about" class="hover:text-blue-600">About</a></li>
+        <li><a href="#contact" class="hover:text-blue-600">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero-gradient pt-28">
+  <div class="flex flex-col md:flex-row items-center justify-center gap-10 px-6">
+
+    <img src="assetss/image/ilustation.png" alt="" class="w-full md:w-1/4">
+
+    <div class="max-w-xl text-center md:text-left">
+      <h1 class="text-5xl font-bold">
+        Slicing Web — Project Showcase
+      </h1>
+      <p class="text-lg text-gray-300 mt-4">project saya yang dapat anda lihat</p>
+    </div>
+
+  </div>
+</section>
+
+  <section id="about" class="py-16 px-6 bg-white">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-10 items-center">
+      <img src="assetss/image/foto profil.jpg" alt="Foto Profil" class="w-56 h-56 md:w-72 md:h-72 rounded-full object-cover shadow-md mx-auto md:mx-0" />
+      <div>
+        <h2 class="text-3xl font-bold mb-4">Halo, Saya Fadhlan</h2>
+        <p class="text-gray-600 leading-relaxed">Saya Mahasiswa Sistem Informatika yang tertarik pada frontend development dan UI/UX design. Saya suka mengubah desain menjadi halaman web yang responsif dan rapi.</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-16 px-6 max-w-6xl mx-auto">
+    <h2 class="text-4xl font-bold text-center mb-10">Projects</h2>
+
+    <div class="grid gap-8 grid-cols-1 md:grid-cols-3">
+
+      <article class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+        <img src="assetss/image/LMS icon.png" alt="Project 1" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">Random Quote Machine</h3>
+          <p class="text-gray-600 mb-4">A simple app that displays random quotes fetched from an API.</p>
+          <a href="#" class="inline-block px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800">View project</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+        <img src="assetss/image/PM icon.png" alt="Project 2" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">ToDo App</h3>
+          <p class="text-gray-600 mb-4">A minimal ToDo app with local storage and simple interactions.</p>
+          <a href="#" class="inline-block px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800">View project</a>
+        </div>
+      </article>
+
+      <article class="bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-2xl transition">
+        <img src="assetss/image/Port icon.png" alt="Project 3" class="w-full h-48 object-cover" />
+        <div class="p-6">
+          <h3 class="text-xl font-bold mb-2">Markdown Previewer</h3>
+          <p class="text-gray-600 mb-4">A small tool to convert markdown text into live HTML preview.</p>
+          <a href="#" class="inline-block px-4 py-2 bg-gray-900 text-white rounded-lg hover:bg-gray-800">View project</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  
+  <!-- CONTACT -->
+  <section id="contact" class="py-12 px-6">
+    <div class="max-w-6xl mx-auto text-center">
+      <h3 class="text-2xl font-bold mb-4">Contact</h3>
+      <p class="text-gray-600">fadlanmuhammad480@gmail.com • 0822-5574-2470</p>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-300 text-center py-6">
+    <p>© 2025 fadhlan . All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
